@@ -44,7 +44,7 @@ def plot_lineset(
         )
 
     norm = matplotlib.colors.Normalize(vmin=np.min(parameter), vmax=np.max(parameter))
-    cm = matplotlib.cm.get_cmap(colormap)
+    cm = matplotlib.colormaps[colormap]
     sm = matplotlib.cm.ScalarMappable(cmap=cm, norm=norm)
     sm.set_array([])
 

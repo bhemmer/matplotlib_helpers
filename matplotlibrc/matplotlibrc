@@ -49,6 +49,7 @@ ytick.minor.width: 0.3
 ytick.minor.visible: True
 ytick.labelsize: 7
 
+date.converter: concise
 date.autoformatter.hour: %H:%M
 date.autoformatter.minute: %M:%S
 date.autoformatter.second: %M:%S
